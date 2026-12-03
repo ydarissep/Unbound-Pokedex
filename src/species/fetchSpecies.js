@@ -344,7 +344,7 @@ async function buildSpeciesObj(){
         getTutorLearnsets(species),
         getSprite(species)
     ])
-    species = await getReplaceAbilities(species)
+    //species = await getReplaceAbilities(species) // now happens at the end of regexBaseStats (in regexSpecies.js)
     species = await altFormsLearnsets(species, "forms", "tutorLearnsets")
     species = await altFormsLearnsets(species, "forms", "TMHMLearnsets")
     species = await getChanges(species, "https://raw.githubusercontent.com/Skeli789/Dynamic-Pokemon-Expansion/master/src/Base_Stats.c"),

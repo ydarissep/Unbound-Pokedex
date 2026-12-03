@@ -31,7 +31,7 @@ function regexSpecies(textSpecies, species){
 
 
 
-function regexBaseStats(textBaseStats, species){
+async function regexBaseStats(textBaseStats, species){
     const lines = textBaseStats.split("\n")
 
     const regex = /baseHP|baseAttack|baseDefense|baseSpeed|baseSpAttack|baseSpDefense|type1|type2|item1|item2|eggGroup1|eggGroup2|ability1|ability2|hiddenAbility/
@@ -83,6 +83,9 @@ function regexBaseStats(textBaseStats, species){
             }
         }
     })
+
+    species = await getReplaceAbilities(species)
+
     return getBST(species)
 }
 
