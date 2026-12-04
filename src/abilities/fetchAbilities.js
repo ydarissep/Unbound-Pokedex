@@ -44,9 +44,9 @@ async function buildAbilitiesObj(){
     abilities = await getVanillaAbilitiesDescription(abilities)
     await Promise.all([
         getAbilitiesIngameName(abilities),
-        getAbilitiesDescription(abilities),
-        getNewAbilities(abilities)
+        getAbilitiesDescription(abilities)
     ])
+    abilities = await getNewAbilities(abilities) // LEAVE IT HERE OR IT WILL RACE AND CREATE BUGS
 
     abilities["ABILITY_NEUTRALIZINGGAS"]["description"] = "All Abilities are nullified."
     abilities["ABILITY_FULLMETALBODY"]["description"] = "Prevents ability reduction."

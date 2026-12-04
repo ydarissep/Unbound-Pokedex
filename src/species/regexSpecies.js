@@ -83,9 +83,7 @@ async function regexBaseStats(textBaseStats, species){
             }
         }
     })
-
-    species = await getReplaceAbilities(species)
-
+    
     return getBST(species)
 }
 

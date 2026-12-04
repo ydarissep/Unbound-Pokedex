@@ -207,21 +207,3 @@ function regexNewAbilities(replaceAbilities, abilities){
     
     return abilities
 }
-
-
-
-
-
-
-
-function replaceAbilityString(ability){
-    const replaceStringObject = {
-        "test": "test",
-    }
-    if(ability in replaceStringObject){
-        return replaceStringObject[ability]
-    }
-    else{
-        return ability
-    }
-}
